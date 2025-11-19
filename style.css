@@ -1,0 +1,199 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.player{
+    height: 95vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.wrapper{
+    border: 1px solid transparent;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px,rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+.details{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.trackArt{
+    margin: 25px;
+    height: 250px;
+    width: 250px;
+    border: 2px solid #fff;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    -moz-box-shadow:0px 6px 5px #ccc;
+
+    box-shadow: 0px 6px 5px #ccc;
+    -moz-boder-radius:190px;
+    -webkit-border-radius:190px;
+    border-radius: 190px;
+    margin-bottom: 30px;
+
+}
+.nowPlaying{
+    font-size: 1rem;
+}
+.trackName{
+    font-size: 2.5rem;
+}
+.trackArtist{
+    margin-top: 5px;
+    font-size: 1.5rem;
+}
+ .buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 30px;
+ }
+ .active{
+    color: black;
+ }
+ .repeatTrack,
+ .randomTrack,
+ .playPauseTrack,
+ .prevTrack,
+ .nextTrack{
+    padding: 25px;
+    opacity: 0.8;
+    transition: opacity .2s;
+ }
+
+  .repeatTrack:hover,
+ .randomTrack:hover,
+ .playPauseTrack:hover,
+ .prevTrack:hover,
+ .nextTrack:hover
+ {
+    opacity: 1.0;
+ }
+.sliderContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.seekSlider,
+.volumeSilder{
+     -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      height: 5px;
+      background: #83a9ff;
+      -webkit-transition: .2s;
+      transition: opacity .2s;
+}
+.seekSlider::-webkit-slider-thumb,
+.volumeSilder::-webkit-slider-thumb{
+         -webkit-appearance: none;
+           -moz-appearance: none;
+             appearance: none;
+             width: 15px;
+             height: 15px;
+             background: white;
+             border: 3px solid #3774ff;
+             cursor: pointer;
+             border-radius: 100%;
+}
+.seekSlider:hover,
+.volumeSilder:hover{
+    opacity: 1.0;
+}
+.seekSlider{
+    width: 60%;
+}
+.volumeSilder{
+    width: 30%;
+}
+.currentTime,
+.totalTime{
+    padding: 10px;
+}
+i.fa-volumeDown,
+i.fa-volumeUp{
+    padding: 10px;
+}
+i,
+i.fa-play-circle,
+i.fa-pause-circle,
+i.fa-step-forward,
+i.fa-step-backward{
+    cursor: pointer;
+}
+
+.randomActive{
+    color: black;
+}
+.rotate{
+    animation: rotation 8s infinite linear;
+}
+@keyframes rotation{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform:rotate(359deg) ;
+    }
+}
+.loader{
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loader  .stroke{
+    background: #f1f1f1;
+    height: 150%;
+    width: 10px;
+    border-radius: 50px;
+    margin: 0px 50px;
+    animation: animate 1.4s linear infinite;
+
+}
+@keyframes animate{
+    50%{
+        height: 20%;
+        background: #4286f4;
+    }
+    100%{
+        height: 100%;
+    }
+}
+
+.stroke:nth-child(1)
+{
+    animation-delay: 0s;
+}
+.stroke:nth-child(2)
+{
+    animation-delay: 0.3s;
+}
+.stroke:nth-child(3)
+{
+    animation-delay: 0.6s;
+}
+.stroke:nth-child(4)
+{
+    animation-delay: 0.9s;
+}
+.stroke:nth-child(5)
+{
+    animation-delay: 0.6s;
+}
+.stroke:nth-child(6)
+{
+    animation-delay: 0.3s;
+}
+.stroke:nth-child(7)
+{
+    animation-delay: 0s;
+}
+

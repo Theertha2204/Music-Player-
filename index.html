@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+    <link rel="stylesheet" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+   <div class="player">
+    <div class="wrapper">
+        <div class="details">
+            <div class="nowPlaying">PLAYING x of y</div>
+            <div class="trackArt"></div>
+            <div class="trackName">Track Name</div>
+            <div class="trackArtist">Track Artist</div>
+        </div>
+        <div class="sliderContainer">
+            <div class="currentTime">00:00</div>
+            <input type="range" min="1" max="100" value="0" class="seekSlider" onchange="seekTo()">
+            <div class="totalDuration">00:00</div>
+        </div>
+        <div class="sliderContainer">
+            <i class="fa fa-volume-down"></i>
+            <input type="range" min="1" max="100" value="99" class="volumeSlider" onchange="setVolume()">
+            <i class="fa fa-volume-up"></i>
+        </div>
+
+        <div class="buttons">
+            <div class="randomTrack" onclick="randomTrack()">
+                <i class="fas fa-random fa-2x" title="random"></i>
+            </div>
+
+             <div class="prevTrack" onclick="prevTrack()">
+                <i class="fa fa-step-backward fa-2x"></i>
+            </div>
+             <div class="playPauseTrack" onclick="playPauseTrack()">
+                <i class="fa fa-play-circle fa-5x"></i>
+            </div>
+             <div class="nextTrack" onclick="nextTrack()">
+                <i class="fa fa-step-forward fa-2x" ></i>
+            </div>
+             <div class="repeatTrack" onclick="repeatTrack()">
+                <i class="fa fa-repeat fa-2x" title="repeat"></i>
+            </div>
+        </div>
+
+        <div id="wave">
+            <span class="stroke"></span>
+             <span class="stroke"></span>
+              <span class="stroke"></span>
+               <span class="stroke"></span>
+                <span class="stroke"></span>
+                 <span class="stroke"></span>
+                  <span class="stroke"></span>
+        </div>
+
+    </div>
+   </div> 
+</body>
+</html>
