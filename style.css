@@ -7,13 +7,18 @@ body{
     display: flex;
     align-items: center;
     flex-direction: column;
+    background-color:rgb(6, 87, 96) ;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px,rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    
     justify-content: center;
 }
 .wrapper{
     border: 1px solid transparent;
     padding: 30px;
     border-radius: 20px;
+     background-color:rgb(122, 197, 244) ;
     box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px,rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    
 }
 .details{
     display: flex;
@@ -196,4 +201,5 @@ i.fa-step-backward{
 {
     animation-delay: 0s;
 }
+
 
